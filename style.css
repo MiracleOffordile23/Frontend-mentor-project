@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(231, 198, 204);
+}
+
+.time{
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    margin: 250px;
+    border-radius: 60px;
+}
+
+.section{
+    background-color: rgb(248, 229, 233);
+    border-radius: 20px;
+    padding: 5px;
+}
+
+.image{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    size: 100%;
+}
+
+.space{
+    display: flex;
+      gap: 60px;
+        display: flex;
+  justify-content: space-between; 
+  align-items: center;          
+  max-width: 600px; 
+}
